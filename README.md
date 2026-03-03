@@ -252,7 +252,7 @@ The following benchmark uses synthetic structured weights with rank $\approx 15\
 | L2 | 36.6 | 72.8% | 1.59% | 2.61% | Good |
 | L3 | 50.3 | 100.0% | 0.00% | 0.00% | Exact |
 
-*Relative error defined as $\|\hat{\mathbf{W}} - \mathbf{W}\|_F \,/\, \|\mathbf{W}\|_F$ per tensor, averaged across all tensors.*
+*Relative error per tensor:* $\lVert \hat{\mathbf{W}} - \mathbf{W} \rVert_F \;/\; \lVert \mathbf{W} \rVert_F$, *averaged across all tensors.*
 
 Key observations:
 - Quality improves monotonically across all four levels, as guaranteed by the Eckart–Young bound.
